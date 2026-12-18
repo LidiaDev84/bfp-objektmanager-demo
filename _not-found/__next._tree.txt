@@ -1,2 +1,2 @@
-:HL["/bfp-objektmanager-demo/_next/static/chunks/1ywac7bnwt4w6.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"WOBYznOxA5QAAU6Gev1B0"}
+:HL["/bfp-objektmanager-demo/_next/static/chunks/0qt5-fo7-xqtc.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"ovD1-ZcPO95sweXgUyJF4"}
